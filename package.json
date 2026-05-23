@@ -1,0 +1,15 @@
+{
+  "name": "docflow",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "npm run build:process && npm run build:search",
+    "build:process": "cd functions/process-document && npm run build",
+    "build:search": "cd functions/search-documents && npm run build"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.145",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "esbuild": "^0.20.0"
+  }
+}
